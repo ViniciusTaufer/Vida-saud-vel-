@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Cadastro - Vida Saudável</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="style.css"
+  />
+</head>
+<body>
+  <div id="topo">
+    <div><i class="fas fa-heartbeat"></i> Vida Saudável</div>
+  </div>
+
+  <div class="container">
+    <h2>Cadastro de Paciente</h2>
+    <form onsubmit="cadastrar(event)">
+      <input
+        id="cadastro-nome"
+        type="text"
+        placeholder="Nome completo"
+        required
+      />
+      <input id="cadastro-cpf" type="text" placeholder="CPF" required />
+      <input id="cadastro-email" type="email" placeholder="E-mail" required />
+      <input
+        id="cadastro-senha"
+        type="password"
+        placeholder="Senha"
+        required
+      />
+      <input
+        id="cadastro-confirmar-senha"
+        type="password"
+        placeholder="Confirmar senha"
+        required
+      />
+      <input
+        id="cadastro-telefone"
+        type="tel"
+        placeholder="Telefone"
+        required
+      />
+
+      <input id="cadastro-rua" type="text" placeholder="Rua" required />
+      <input
+        id="cadastro-numero"
+        type="text"
+        placeholder="Número da casa"
+        required
+      />
+      <input id="cadastro-bairro" type="text" placeholder="Bairro" required />
+      <input id="cadastro-cidade" type="text" placeholder="Cidade" required />
+
+      <label class="regulamento-label">
+        <input type="checkbox" required />
+        Li e aceito os
+        <a href="regulamento.pdf" target="_blank">termos de uso</a>
+      </label>
+
+      <button type="submit">Cadastrar</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

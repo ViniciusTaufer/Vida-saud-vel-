@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Login - Vida Saudável</title>
+  <link rel="stylesheet" href="style.css" />
+  <link
+    rel="stylesheet"
+    href="style.css"
+  />
+</head>
+<body>
+  <div id="topo">
+    <div><i class="fas fa-heartbeat"></i> Vida Saudável</div>
+  </div>
+
+  <div class="container">
+    <h2>Login do Paciente</h2>
+    <form onsubmit="login(event)">
+      <input id="login-usuario" type="email" placeholder="E-mail" required />
+      <input
+        id="login-senha"
+        type="password"
+        placeholder="Senha"
+        required
+      />
+      <button type="submit">Entrar</button>
+    </form>
+    <p>
+      Não tem uma conta?
+      <a href="cadastro.html">Cadastre-se aqui</a>
+    </p>
+
+    <label class="regulamento-label">
+      <input type="checkbox" required />
+      Li e aceito os
+      <a href="regulamento.pdf" target="_blank">termos de uso</a>
+    </label>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

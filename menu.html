@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <title>Menu - Saúde</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="topo">
+    <div>Portal Saúde</div>
+  </div>
+
+  <div class="container">
+    <h2>Menu Principal</h2>
+    <p id="saudacao"></p>
+
+    <h3>Seus Dados</h3>
+    <ul id="dados-usuario"></ul>
+
+    <button onclick="logout()">Sair</button>
+  </div>
+  <a href="file:///C:/Users/aluno/Desktop/trabalho/Nova%20pasta/informa%C3%A7oes.html" class="btn-canto-top">Sobre</a>
+
+
+
+  <script src="script.js"></script>
+  <script>
+    verificarLogin();
+    mostrarDadosUsuario();
+  </script>
+</body>
+</html>
